@@ -1,0 +1,68 @@
+{
+  "study_id": "AS-031",
+  "title": "All-Sky Gaia DR4 X-Ray Gravitationally Lensed Quasars, Dual Active Galactic Nuclei, and the 80.6% Exact-int64 Stellar-Interloper Contamination Audit (AS-031)",
+  "author": "Sean Russell (Space Dealer, Slop Dealer Research Institute, Perth, WA, Australia)",
+  "date": "2026-12-07",
+  "files": [
+    {
+      "path": ".zenodo.json",
+      "bytes": 2134,
+      "sha256": "45582cd7099ab41aefd3bb94e9b8c7ca5b21f2bf9796b041a823c8910f2e16f6"
+    },
+    {
+      "path": "CITATION.cff",
+      "bytes": 649,
+      "sha256": "f878ce42ed119c776dbfe9550086260106bef5a044793e143ba1890aea43eaf0"
+    },
+    {
+      "path": "figures/fig1_allsky_gravlens_xray_and_interloper_audit.png",
+      "bytes": 756591,
+      "sha256": "0f3972f8f507e3a0f7a08e0c6752d27e9b6c288690046f9d31e185a178bfce88"
+    },
+    {
+      "path": "figures/fig2_component_geometry_and_midir_agn_diagnostics.png",
+      "bytes": 952071,
+      "sha256": "eed2e2c6f74f7ff8c5dce1c42198d041451e17870cb7eb20618250f3e75a241b"
+    },
+    {
+      "path": "figures/gold12_lensed_quasar_cutout_sheet.png",
+      "bytes": 2044835,
+      "sha256": "97ac73f9df2ad78303760bc6d0a52f02ccad29720d32e38f7d1108241d5c85c6"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1116,
+      "sha256": "3ebf0736f31d4e9702b138556c48dc7a94b88669348c05b18533f096dbdf24b4"
+    },
+    {
+      "path": "README.md",
+      "bytes": 33533,
+      "sha256": "cb49816a5958d34a57eda2f0a215136221797f56eefc6e1e2acbea20dd07fb59"
+    },
+    {
+      "path": "tables/as031_blind_lens_recoveries.csv",
+      "bytes": 4482,
+      "sha256": "ccdbbee046eb08fea535567140e46a8d691cc47ae568e0fbeb7bad457cf65e0d"
+    },
+    {
+      "path": "tables/as031_component_interloper_audit.csv",
+      "bytes": 1476,
+      "sha256": "da5c62c0a19a0d48a3a01ba2ba1a90ec21f374ed410a96c2edb3c4ef0b93bbea"
+    },
+    {
+      "path": "tables/as031_gravlens_vetted_catalog.csv",
+      "bytes": 77228,
+      "sha256": "46a55ee134515830d36ed3df8a774bffb82f409e666cf8049184f2e918f8ffb4"
+    },
+    {
+      "path": "tables/gold12_xray_lensed_quasars.csv",
+      "bytes": 6564,
+      "sha256": "28f285664f2f801eb88f262d19557fa27e1df5f0ec4397490095f321c28f7906"
+    },
+    {
+      "path": "verify_as031.py",
+      "bytes": 11340,
+      "sha256": "b1d433bcd4f560814249df9c636fec377334749febaaf0c41917ca5ad02bface"
+    }
+  ]
+}
