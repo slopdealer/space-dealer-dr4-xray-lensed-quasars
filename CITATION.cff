@@ -6,8 +6,8 @@ authors:
   - family-names: Russell
     given-names: Sean
     affiliation: "Space Dealer, Slop Dealer Research Institute, Perth, WA, Australia"
-date-released: 2026-12-07
-version: 1.0.0
+date-released: 2026-12-09
+version: 1.1.0
 license: MIT
 url: "https://slopdealer.com/research/papers/as-031/"
 repository-code: "https://github.com/slopdealer/space-dealer-dr4-xray-lensed-quasars"

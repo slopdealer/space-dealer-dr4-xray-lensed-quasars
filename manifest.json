@@ -6,13 +6,13 @@
   "files": [
     {
       "path": ".zenodo.json",
-      "bytes": 2134,
-      "sha256": "eae18b4ffa26e649636696c5bfe77d1dba950b6bebd59bd816b3141cc9a5df5a"
+      "bytes": 2001,
+      "sha256": "e5d780fe9ec1cf612cfb1b5bd3ced778ef2aac0fd7441ac6040a425f690bdfda"
     },
     {
       "path": "CITATION.cff",
       "bytes": 649,
-      "sha256": "179f0c789af3391391b3eb649f6396107084cb221e0929399f0ae7191e88e507"
+      "sha256": "bd9063ffde6dc7aed586630479fce8c4d5cb5da6fc3e9b5b1aa1299c5e9b0732"
     },
     {
       "path": "figures/fig1_allsky_gravlens_xray_and_interloper_audit.png",
