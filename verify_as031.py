@@ -203,7 +203,7 @@ def main() -> int:
 
     # 15. LF-only line endings across all text files in publication pack
     crlf_files = []
-    for p in ROOT.rglob("*"):
+    for p in [q for q in ROOT.rglob("*") if ".git" not in q.parts]:
         if p.is_file() and p.suffix.lower() in (".md", ".csv", ".json", ".cff", ".py", "") and p.name != "LICENSE" or p.name == "LICENSE":
             if p.is_file() and p.suffix.lower() != ".png":
                 if b"\r\n" in p.read_bytes():
