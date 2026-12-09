@@ -4,9 +4,9 @@
 
 **Formula line:** 12 visually verified uncatalogued exact-int64 Gaia DR4 lensed quasar and dual-AGN candidates (8/12 eROSITA eRASS1 X-ray detected, 11/12 radio-quiet plus 1 NVSS radio-X-ray merger, 12/12 Stern W1 - W2 >= 0.81 in 10-year NEOWISE-R), 24 blind recoveries of iconic gravitational lenses, and an all-sky 3,000-system 80.6% (82.7% of 5-parameter secondaries) foreground Milky Way star interloper audit
 
-> **Literature update (9 December 2026).** Prior designations are credited for 7 catalogued objects. See the [notice at the end of this file](#literature-update-9-december-2026) and `tables/prior_identifications_20261209.csv`. The text, tables and figures of this release are otherwise unchanged, and the archived Zenodo record predates this notice.
+> **Literature update (9 December 2026).** Prior designations are credited for 7 catalogued objects. See the [notice at the end of this file](#literature-update-9-december-2026) and `tables/prior_identifications_20261209.csv`. The text, tables and figures of this release are otherwise unchanged. Archived versions before 1.1.0 predate this notice.
 
-> **Standard checks notice (9 December 2026).** 5 objects are relabelled after standard astronomical checks; notes are added for 7 objects. See the [notice in this file](#standard-checks-notice-9-december-2026) and `tables/standard_checks_20261209.csv`. The text, tables and figures of this release are otherwise unchanged, and the archived Zenodo record predates this notice.
+> **Standard checks notice (9 December 2026).** 5 objects are relabelled after standard astronomical checks; notes are added for 7 objects. See the [notice in this file](#standard-checks-notice-9-december-2026) and `tables/standard_checks_20261209.csv`. The text, tables and figures of this release are otherwise unchanged. Archived versions before 1.1.0 predate this notice.
 
 ## Abstract
 
