@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-title: "All-Sky Gaia DR4 X-Ray Gravitationally Lensed Quasars, Dual Active Galactic Nuclei, and the 80.6% Exact-int64 Stellar-Interloper Contamination Audit (AS-031)"
+title: "Foreground Stars in the Gaia DR4 Lensed-Quasar Candidate Table: An 80.6% Contamination Audit, 24 Known-Lens Recoveries and 12 Pairs for Spectroscopy (AS-031)"
 message: "If you use these catalogs, interloper audit tables, or verification scripts, please cite this study."
 type: dataset
 authors:
