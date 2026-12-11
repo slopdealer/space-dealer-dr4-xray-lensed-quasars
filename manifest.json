@@ -6,13 +6,13 @@
   "files": [
     {
       "path": ".zenodo.json",
-      "bytes": 2167,
-      "sha256": "01ccb4ef6eebf9dea457bb0a23d6bdc03ef1ab4cffaab93989ee15f844b413cd"
+      "bytes": 2077,
+      "sha256": "41a51bbd2262fa673dc05ea1a6d7e1fbac37a86894d49477b1ada40187115f69"
     },
     {
       "path": "CITATION.cff",
-      "bytes": 649,
-      "sha256": "bd9063ffde6dc7aed586630479fce8c4d5cb5da6fc3e9b5b1aa1299c5e9b0732"
+      "bytes": 684,
+      "sha256": "9b64ff66d1ec90372974e55d942d0d8fbca70030a9ed76945ece7f5aa62c6db9"
     },
     {
       "path": "figures/fig1_allsky_gravlens_xray_and_interloper_audit.png",
@@ -36,8 +36,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 42716,
-      "sha256": "443c2e368efaa7d70c4f2102422388573f0fe4ae6b3ca2fb2e2fac79cddbbeb0"
+      "bytes": 42813,
+      "sha256": "da16396f96ea0131b0ad3f0308132c6d2301e0cfdaebf226f639be5fee40e0ea"
     },
     {
       "path": "tables/as031_blind_lens_recoveries.csv",

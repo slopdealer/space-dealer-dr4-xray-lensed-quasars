@@ -1,5 +1,7 @@
 # Foreground Stars in the Gaia DR4 Lensed-Quasar Candidate Table: An 80.6% Contamination Audit, 24 Known-Lens Recoveries and 12 Pairs for Spectroscopy (AS-031)
 
+Zenodo DOI (latest version): [10.5281/zenodo.24955434](https://doi.org/10.5281/zenodo.24955434)
+
 > **Wording revised 9 December 2026.** The title and summary now state what was measured and credit earlier work. Earlier archived versions keep the title they were published under.
 
 Twelve Gaia DR4 pairs are candidates for spectroscopy to test for gravitational lensing or dual active galactic nuclei. Seven have a SIMBAD AGN counterpart at the primary position. Eight have eROSITA X-ray detections, one has an NVSS radio detection, and all twelve meet the mid-infrared colour cut. The original blind search recovered 24 known systems. In the wider sample of 3,000 systems, 80.6% had a foreground stellar interloper (82.7% among those with five-parameter secondary astrometry).
