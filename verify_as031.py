@@ -104,7 +104,7 @@ def main() -> int:
     check("05_gold12_dual_zero_pm_plx", max_pm <= 3.0 and max_plx <= 2.5,
           f"max PM/sigma={max_pm:.2f} (<=3.5 gate), max |plx/sigma|={max_plx:.2f} (<=3.0 gate)", results)
 
-    # 6. Gold 12 strict uncatalogued purity & disjoint from AS-007
+    # 6. Original catalogue exclusions and the later five-arcsecond SIMBAD check.
     as007_ids = {"628262490299673728", "628262494594787328"}
     bad_cat = [
         r["lens_source_id"] for r in gold
@@ -118,8 +118,13 @@ def main() -> int:
         or r["c1_gaia_source_id"] in as007_ids
         or r["c2_gaia_source_id"] in as007_ids
     ]
-    check("06_gold12_catalog_purity", len(bad_cat) == 0,
-          f"12/12 zero-catalog & disjoint from AS-007 (bad={bad_cat})", results)
+    simbad = [r for r in gold if r["c1_simbad_status_20261211"] == "matched"]
+    empty = [r for r in gold if r["c1_simbad_status_20261211"] == "checked_empty"]
+    primary_ok = (len(simbad) == 7 and len(empty) == 5 and all(r["c1_simbad_id_20261211"]
+                  and r["c1_simbad_otype_20261211"] == "AGN"
+                  and 0 <= float(r["c1_simbad_sep_arcsec_20261211"]) <= 5 for r in simbad))
+    check("06_gold12_catalogue_checks", len(bad_cat) == 0 and primary_ok,
+          f"12/12 pass original catalogue cuts and are disjoint from AS-007; {len(simbad)} SIMBAD AGN primaries (bad={bad_cat})", results)
 
     # 7. Gold 12 eROSITA eRASS1 X-ray detections (8/12) & explicit radio separation (11 RQ + 1 NVSS)
     n_xray = sum(1 for r in gold if r["erass1_detected"] == "True" and r["erass1_flux_cgs"] != "")
@@ -154,7 +159,10 @@ def main() -> int:
     v_xray = sum(1 for r in vet if r["erass1_detected"] == "True")
     v_pure = sum(1 for r in vet if r["audit_class"] == "TIER_A_PURE_EXACT_INT64_PAIR")
     v_gold = sum(1 for r in vet if r["is_gold12"] == "True")
-    check("11_vetted275_catalog_stats", len(vet) == 275 and v_xray == 98 and v_pure == 185 and v_gold == 12,
+    wfi = next((r for r in vet if r["c1_gaia_source_id"] == "6674418764699092736"), {})
+    has_wfi = (wfi.get("subsequent_lens_identification", "").startswith("WFI J2033-4723")
+               and wfi.get("is_gold12") == "False" and wfi.get("blind_known_lens_name") == "")
+    check("11_vetted275_catalog_stats", has_wfi and len(vet) == 275 and v_xray == 98 and v_pure == 185 and v_gold == 12,
           f"N={len(vet)}, eRASS1={v_xray}, Tier-A pure={v_pure}, flagged Gold12={v_gold}", results)
 
     # 12. All-sky 3,000-system exact-int64 interloper audit core invariants

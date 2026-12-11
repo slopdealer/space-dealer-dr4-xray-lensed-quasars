@@ -6,8 +6,8 @@
   "files": [
     {
       "path": ".zenodo.json",
-      "bytes": 2001,
-      "sha256": "e5d780fe9ec1cf612cfb1b5bd3ced778ef2aac0fd7441ac6040a425f690bdfda"
+      "bytes": 2167,
+      "sha256": "01ccb4ef6eebf9dea457bb0a23d6bdc03ef1ab4cffaab93989ee15f844b413cd"
     },
     {
       "path": "CITATION.cff",
@@ -36,8 +36,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 41829,
-      "sha256": "caab5fcd21fae867bcb96396e8766256e9b6d0882b34e2079c61719381ca4ef0"
+      "bytes": 42716,
+      "sha256": "443c2e368efaa7d70c4f2102422388573f0fe4ae6b3ca2fb2e2fac79cddbbeb0"
     },
     {
       "path": "tables/as031_blind_lens_recoveries.csv",
@@ -51,18 +51,18 @@
     },
     {
       "path": "tables/as031_gravlens_vetted_catalog.csv",
-      "bytes": 77228,
-      "sha256": "46a55ee134515830d36ed3df8a774bffb82f409e666cf8049184f2e918f8ffb4"
+      "bytes": 79299,
+      "sha256": "af440d4096d8b4ffe7ae9697f393941e1d805ee9539c0d23eda56fed473a0a6a"
     },
     {
       "path": "tables/gold12_xray_lensed_quasars.csv",
-      "bytes": 6564,
-      "sha256": "28f285664f2f801eb88f262d19557fa27e1df5f0ec4397490095f321c28f7906"
+      "bytes": 7166,
+      "sha256": "855a63aab564deab11d18c53f7092d49da3c0b80c2263a82010e4dcdb32ff3b3"
     },
     {
       "path": "verify_as031.py",
-      "bytes": 11378,
-      "sha256": "2083c47001552f9c675f67b9ac3c197a3708ef03d31ee9a3dddbb5bfe7ed6ca7"
+      "bytes": 12157,
+      "sha256": "467294f62c8019843d015ef6582fe04099453f52af8888ad9a5d25bb65cba931"
     }
   ]
 }
